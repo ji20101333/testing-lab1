@@ -336,10 +336,10 @@ public final class Board {
             return false;
         }
         for (int r = 0; r < size; r++) {
-            for (int c = 0; c < size - 1; c++) {
+            for (int c = 0; c < size; c++) {
                 Cell current = grid[r][c];
                 // right neighbour
-                if (current.canMergeWith(grid[r][c + 1])) {
+                if (c + 1 < size && current.canMergeWith(grid[r][c + 1])) {
                     return false;
                 }
                 // lower neighbour
