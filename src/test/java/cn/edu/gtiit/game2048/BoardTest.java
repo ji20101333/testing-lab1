@@ -163,6 +163,13 @@ class BoardTest {
         }
 
         @Test
+        @DisplayName("constructors reject negative sizes")
+        void constructorsRejectNegativeSizes() {
+            assertThrows(IllegalArgumentException.class, () -> new Board(-1, new Random(1)));
+            assertThrows(IllegalArgumentException.class, () -> new Board(-4));
+        }
+
+        @Test
         @DisplayName("the constructor rejects a null random generator")
         void constructorRejectsNullRandom() {
             assertThrows(NullPointerException.class, () -> new Board(4, (Random) null));
