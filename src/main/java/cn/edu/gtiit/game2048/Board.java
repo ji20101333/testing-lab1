@@ -99,7 +99,7 @@ public final class Board {
      * @throws NullPointerException     if {@code random} is {@code null}
      */
     public Board(int size, Random random) {
-        if (size < 0) {
+        if (size <= 0) {
             throw new IllegalArgumentException("Board size must be positive: " + size);
         }
         this.size = size;
