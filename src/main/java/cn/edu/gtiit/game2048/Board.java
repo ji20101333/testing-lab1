@@ -514,7 +514,7 @@ public final class Board {
         for (int col = 0; col < size; col++) {
             // Collect the column, from bottom to top
             List<Cell> line = new ArrayList<>();
-            for (int row = 0; row < size; row++) {
+            for (int row = size - 1; row >= 0; row--) {
                 line.add(grid[row][col]);
             }
             // Remove the empty cells
